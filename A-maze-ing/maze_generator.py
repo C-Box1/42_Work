@@ -12,7 +12,7 @@ class MazeGenerator:
         self.height= height
         self.random = random.Random(seed)
         self.maze = [
-            [15 for _ in range(wiDth)]
+            [15 for _ in range(width)]
             for _ in range(height)
         ]
 
